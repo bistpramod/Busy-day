@@ -11,15 +11,7 @@ function Featured() {
           Explore our hand-picked collection of premium products.
         </p>
       </div>
-      {/* <ProductCard
-      image="#"
-      title="#"
-      category="#"
-      price={100}  // the types are defined in the product Card props and from there is hould give the values here 
-      
-      /> */}
-
-      {/* above is not the good way to display items  */}
+     
 
       <div className="grid grid-cols-4 gap-6">
         {featuredProducts.map((product) => (

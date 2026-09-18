@@ -9,12 +9,12 @@ const navLinks = [
   // { to: "/about", label: "About" },
   // { to: "/contact", label: "Contact" },
 
-  // CHANGED: These are now section links on the same page.
+  // These  section links on the same page.
   { href: "#featured", label: "Featured" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 
-  // Cart is still a separate page.
+  // Cart is  a separate page.
   { to: "/cart", label: "Cart🛒" },
   { href: "#footer", label: "Footer" },
 ];
@@ -40,11 +40,11 @@ const Navbar = () => {
 
         <ul className="flex items-center gap-1">
 
-          {/* CHANGED: We now check each object in navLinks */}
+         
           {navLinks.map((link) => (
             <li key={link.label}>
 
-              {/* CHANGED: If the object has 'to', it's a page route (Home, Cart) */}
+              
               {link.to ? (
                 <NavLink
                   to={link.to}
@@ -54,7 +54,7 @@ const Navbar = () => {
                   {link.label}
                 </NavLink>
               ) : (
-                /* CHANGED: If the object has 'href', it's a section on the same page */
+             
                 <a
                   href={link.href}
                   className="rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900"
