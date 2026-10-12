@@ -1,4 +1,4 @@
-we are using app router so any thing we put in the src/app will be filebased routing 
+ we are using app router so any thing we put in the src/app will be filebased routing 
 
 
 
