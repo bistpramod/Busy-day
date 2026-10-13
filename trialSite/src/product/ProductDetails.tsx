@@ -4,9 +4,7 @@ import { products } from "../data/products";
 const ProductDetails = () => {
   const { id } = useParams();
 
-  const product = products.find(
-    (product) => product.id === Number(id)
-  );
+  const product = products.find((product) => product.id === Number(id));
 
   if (!product) {
     return (
@@ -19,7 +17,6 @@ const ProductDetails = () => {
   return (
     <div className="min-h-screen bg-gray-50 px-6 py-12">
       <div className="mx-auto grid max-w-6xl gap-10 rounded-xl bg-white p-8 md:grid-cols-2">
-
         {/* Product Image */}
         <div className="overflow-hidden rounded-xl">
           <img
@@ -44,8 +41,8 @@ const ProductDetails = () => {
           </p>
 
           <p className="mb-8 text-gray-600">
-            This is the product description. You can add the actual
-            description from your product data later.
+            This is the product description. You can add the actual description
+            from your product data later.
           </p>
 
           <button className="rounded-lg bg-black py-4 text-white transition hover:bg-amber-600">
