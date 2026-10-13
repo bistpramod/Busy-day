@@ -29,3 +29,8 @@ export const featuredProducts = [
     price: 149,
   },
 ];
+
+export const products = featuredProducts.map((product, index) => ({
+  ...product,
+  id: index + 1,
+}));
