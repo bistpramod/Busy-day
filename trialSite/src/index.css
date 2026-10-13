@@ -1,5 +1,20 @@
 @import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
 html {
-  scroll-behavior: smooth;  
+  scroll-behavior: smooth;
 }
-/* this only works if there is id given to each component in the home component  */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f8f5ef;
+  color: #292524;
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: "Playfair Display", serif; }
+
+::selection { background: #c96442; color: white; }
